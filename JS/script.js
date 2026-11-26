@@ -1,7 +1,6 @@
-// Troque pelo número real da empresa (código do país + DDD + número, só dígitos)
-const WHATSAPP = "5511900000000";
+const WHATSAPP = "+5511961771894";
 
-// Menu do celular
+
 const btn = document.querySelector(".menu-btn");
 const menu = document.getElementById("menu");
 
@@ -12,7 +11,6 @@ if (btn && menu) {
   });
 }
 
-// Formulário de orçamento (só existe na página orcamento.html)
 const form = document.getElementById("form-orcamento");
 
 if (form) {
